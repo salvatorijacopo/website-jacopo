@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>Jacopo Salvatori — Composer & Pianist</title>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
@@ -117,6 +119,7 @@ a.src{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text
 .g-about .c-head{grid-column:1/3}
 .c-portrait{grid-row:2/3;overflow:hidden}
 .c-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1) brightness(1.25) contrast(1.04)}
+.credit{position:absolute;right:10px;bottom:8px;font-size:9.5px;color:#fff;opacity:.6;letter-spacing:.03em}
 .c-bio{overflow:auto;padding:26px 30px;scrollbar-width:thin}
 .c-bio p{margin-bottom:14px;max-width:680px}
 .c-bio p:first-child{font-family:var(--serif);font-weight:var(--sw);letter-spacing:var(--track);font-size:28px;line-height:1.15}
@@ -218,7 +221,7 @@ a.src{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text
     <button class="tab" aria-label="Open About"><span class="n">04</span><span class="v">About</span></button>
     <div class="body"><div class="grid g-about">
       <div class="cell strip c-head"><h2 class="serif">About</h2><span class="mono">Florence · Berlin</span></div>
-      <div class="cell c-portrait"><img src="assets/jacopo-park.jpg" alt="Portrait of Jacopo Salvatori"><div class="grain"></div></div>
+      <div class="cell c-portrait"><img src="assets/jacopo-park.jpg" alt="Portrait of Jacopo Salvatori"><div class="grain"></div><span class="credit mono">Photo © Markus Alexander Voigt</span></div>
       <div class="cell c-bio" id="bio"></div>
     </div></div>
   </section>
@@ -230,7 +233,7 @@ a.src{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text
       <div class="cell c-mail"><p class="mono" style="margin-bottom:16px;color:var(--mute)">Concerts, commissions, collaborations</p><a class="mail" id="mail"></a></div>
       <div class="cell c-foot mono"><p class="lbl">Elsewhere</p><div id="social"></div></div>
       <div class="cell c-foot mono"><p class="lbl">Based in</p><p>Berlin, Germany</p></div>
-      <div class="cell c-foot mono"><p class="lbl">© 2026 Jacopo Salvatori</p><a href="impressum.html">Impressum</a><a href="datenschutz.html">Privacy</a></div>
+      <div class="cell c-foot mono"><p class="lbl">© 2026 Jacopo Salvatori</p><p>Photos: Markus Alexander Voigt</p><a href="impressum.html">Impressum</a><a href="datenschutz.html">Privacy</a></div>
     </div></div>
   </section>
 </div>
